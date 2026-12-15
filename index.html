@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLACE | Coffee & Dessert</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"> -->
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+     <!-- <a href="#home" class="logo">
+        <span class="logo-icon">S</span> -->
+
+        <!-- <span class="logo-text">
+            SOLACE
+            <small>COFFEE & DESSERT</small>
+        </span>
+    </a> 
+
+
+    <div class="solace-mark">
+    <svg viewBox="0 0 100 100"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <circle cx="50" cy="50" r="44"
+                fill="none"
+                stroke="#A47E3B"
+                stroke-width="2.5"/>
+
+        <path d="M62 20
+                 C38 12 27 35 48 44
+                 C72 54 70 76 45 79
+                 C34 80 27 75 24 70"
+              fill="none"
+              stroke="#dfc29b"
+              stroke-width="5"
+              stroke-linecap="round"/>
+
+        <path d="M32 60
+                 Q50 68 68 60
+                 L64 73
+                 Q50 81 36 73 Z"
+              fill="none"
+              stroke="#A47E3B"
+              stroke-width="2.5"/>
+
+        <path d="M68 62 Q80 59 76 70 Q73 75 65 72"
+              fill="none"
+              stroke="#A47E3B"
+              stroke-width="2.5"/>
+    </svg>
+</div> -->
+
+
+
+<div class="logo">
+
+    <div class="logo-icon">
+        <svg viewBox="0 0 100 100"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <!-- حلقه دور لوگو -->
+            <circle cx="50" cy="50" r="45"
+                    fill="none"
+                    stroke="#A47E3B"
+                    stroke-width="2"/>
+
+            <!-- بخار قهوه -->
+            <path d="M40 39 C28 28 48 22 40 12"
+                  fill="none"
+                  stroke="#dfc29b"
+                  stroke-width="3"
+                  stroke-linecap="round"/>
+
+            <path d="M55 38 C72 25 51 21 62 12"
+                  fill="none"
+                  stroke="#dfc29b"
+                  stroke-width="3"
+                  stroke-linecap="round"/>
+
+            <!-- دانه قهوه -->
+            <ellipse cx="51" cy="29" rx="5" ry="8"
+                     fill="#A47E3B"
+                     transform="rotate(35 51 29)"/>
+
+            <path d="M48 23 Q54 29 50 35"
+                  fill="none"
+                  stroke="#21150f"
+                  stroke-width="1.5"/>
+
+            <!-- بدنه فنجان -->
+            <path d="M26 45 H68 L63 69
+                     Q47 80 31 69 Z"
+                  fill="none"
+                  stroke="#dfc29b"
+                  stroke-width="3"
+                  stroke-linejoin="round"/>
+
+            <!-- دسته فنجان -->
+            <path d="M68 49 H74
+                     Q86 49 80 62
+                     Q76 68 65 66"
+                  fill="none"
+                  stroke="#A47E3B"
+                  stroke-width="3"/>
+
+            <!-- زیر فنجان -->
+            <path d="M24 76 Q49 85 75 76"
+                  fill="none"
+                  stroke="#A47E3B"
+                  stroke-width="3"
+                  stroke-linecap="round"/>
+
+        </svg>
+    </div>
+
+    <div class="logo-text">
+        <h1>SOLACE</h1>
+        <p>COFFEE & DESSERT</p>
+    </div>
+
+</div>
+
+
+    <nav class="nav-links">
+
+        <a href="#home">Home</a>
+
+        <div class="dropdown">
+
+            <a href="#menu" class="menu-link">
+                Menu <span>⌄</span>
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="#coffee">Coffee</a>
+                <a href="#hot-coffee">Hot Coffee</a>
+                <a href="#cold-coffee">Cold Coffee</a>
+                <a href="#desserts">Desserts</a>
+
+            </div>
+
+        </div>
+
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="nav-right">
+
+        <button class="cart-button" id="cartButton">
+            ♧ <span id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="subtitle">WELCOME TO SOLACE</span>
+
+        <h1>
+            A Moment of
+            <span>Pure Comfort.</span>
+        </h1>
+
+        <p>
+            Discover the art of exceptional coffee
+            and unforgettable desserts.
+        </p>
+
+        <a href="#menu" class="gold-button">
+            EXPLORE OUR MENU
+        </a>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>EST. 2026</span>
+        <span>COFFEE • DESSERT • MOMENTS</span>
+    </div>
+
+</section>
+
+
+<!-- INTRO SECTION -->
+
+<section class="intro" id="menu">
+
+    <span class="subtitle">THE SOLACE EXPERIENCE</span>
+
+    <h2>
+        More Than Coffee,
+        <span>A Feeling.</span>
+    </h2>
+
+    <p>
+        Every cup tells a story, every dessert creates a memory.
+        Welcome to a place where taste meets elegance.
+    </p>
+
+</section>
+
+
+<!-- MENU SECTION -->
+
+<section class="menu-section">
+
+    <div class="section-heading">
+
+        <span class="subtitle">OUR SELECTION</span>
+
+        <h2>Discover Our Menu</h2>
+
+        <p>
+            Carefully crafted coffee and delightful desserts.
+        </p>
+
+    </div>
+
+
+    <!-- COFFEE -->
+
+    <div class="category-heading" id="coffee">
+
+        <span class="subtitle">FRESHLY BREWED</span>
+
+        <h2>Our Coffee Collection</h2>
+
+    </div>
+
+
+    <!-- HOT COFFEE -->
+
+    <div class="sub-heading" id="hot-coffee">
+        <h3>Hot Coffee</h3>
+        <span></span>
+    </div>
+
+    <div class="product-grid">
+
+        <article class="product-card" data-category="hot">
+
+            <img src="image/espesrsso.png" alt="Espresso">
+
+            <div class="product-info">
+                <h3>Espresso</h3>
+                <p>Rich, bold and beautifully balanced.</p>
+                <div class="product-bottom">
+                    <span>$3.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="hot">
+
+            <img src="image/Cappucino.png" alt="Cappuccino">
+
+            <div class="product-info">
+                <h3>Cappuccino</h3>
+                <p>Espresso with silky steamed milk.</p>
+                <div class="product-bottom">
+                    <span>$4.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="hot">
+
+            <img src="image/cafe latte.png" alt="Latte">
+
+            <div class="product-info">
+                <h3>Caffe Latte</h3>
+                <p>Smooth coffee with creamy milk.</p>
+                <div class="product-bottom">
+                    <span>$4.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="hot">
+
+            <img src="image/Americano.png" alt="Americano">
+
+            <div class="product-info">
+                <h3>Americano</h3>
+                <p>Classic espresso with hot water.</p>
+                <div class="product-bottom">
+                    <span>$3.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- COLD COFFEE -->
+
+    <div class="sub-heading" id="cold-coffee">
+        <h3>Cold Coffee</h3>
+        <span></span>
+    </div>
+
+    <div class="product-grid">
+
+        <article class="product-card" data-category="cold">
+
+            <img src="image-cold coffee/iced-coffee.png" alt="Iced Coffee">
+
+            <div class="product-info">
+                <h3>Iced Coffee</h3>
+                <p>Refreshing coffee served over ice.</p>
+                <div class="product-bottom">
+                    <span>$4.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="cold">
+
+            <img src="image-cold coffee/iced-latte.png" alt="Iced Latte">
+
+            <div class="product-info">
+                <h3>Iced Latte</h3>
+                <p>Cold milk and espresso perfection.</p>
+                <div class="product-bottom">
+                    <span>$4.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="cold">
+
+            <img src="image-cold coffee/iced-brew.png" alt="Cold Brew">
+
+            <div class="product-info">
+                <h3>Cold Brew</h3>
+                <p>Slow brewed for a smooth taste.</p>
+                <div class="product-bottom">
+                    <span>$5.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="cold">
+
+            <img src="image-cold coffee/iced-mocha.png" alt="Iced Mocha">
+
+            <div class="product-info">
+                <h3>Iced Mocha</h3>
+                <p>Chocolate, espresso and cold milk.</p>
+                <div class="product-bottom">
+                    <span>$5.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- DESSERTS -->
+
+    <div class="category-heading dessert-heading" id="desserts">
+
+        <span class="subtitle">SWEET MOMENTS</span>
+
+        <h2>Our Desserts Collection</h2>
+
+        <p>
+            A little sweetness makes every moment special.
+        </p>
+
+    </div>
+
+
+    <div class="product-grid">
+
+        <article class="product-card" data-category="dessert">
+
+            <img src="Desser/chockolate.png" alt="Chocolate Cake">
+
+            <div class="product-info">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate with a soft texture.</p>
+                <div class="product-bottom">
+                    <span>$6.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="dessert">
+
+            <img src="Desser/chesse-cake.png" alt="Cheesecake">
+
+            <div class="product-info">
+                <h3>Cheesecake</h3>
+                <p>Classic creamy and delicate dessert.</p>
+                <div class="product-bottom">
+                    <span>$5.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="dessert">
+
+            <img src="Desser/donuts.png" alt="Donuts">
+
+            <div class="product-info">
+                <h3>Sweet Donuts</h3>
+                <p>Soft, sweet and freshly prepared.</p>
+                <div class="product-bottom">
+                    <span>$3.50</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="dessert">
+
+            <img src="Desser/ice-cream.png" alt="Ice Cream">
+
+            <div class="product-info">
+                <h3>Ice Cream</h3>
+                <p>Delicious and creamy frozen treat.</p>
+                <div class="product-bottom">
+                    <span>$4.00</span>
+                    <button class="add-cart">+</button>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- STORY SECTION -->
+
+<section class="story-section" id="story">
+
+    <div class="story-image"></div>
+
+    <div class="story-content">
+
+        <span class="subtitle">OUR STORY</span>
+
+        <h2>
+            Crafted With
+            <span>Passion.</span>
+        </h2>
+
+        <p>
+            At SOLACE, we believe that the finest experiences
+            are found in the simplest moments.
+
+            From carefully selected coffee beans to
+            beautifully prepared desserts, every detail
+            reflects our passion for quality.
+        </p>
+
+        <a href="#contact" class="gold-button">
+            DISCOVER MORE
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery-section" id="gallery">
+
+    <div class="section-heading">
+
+        <span class="subtitle">A GLIMPSE OF SOLACE</span>
+
+        <h2>Our Gallery</h2>
+
+        <p>Little moments, beautiful details.</p>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <img src="gallary/first-photo.png" alt="Cafe interior">
+
+        <img src="gallary/second-photo.png" alt="Coffee">
+
+        <img src="gallary/third-photo.png" alt="Coffee shop">
+
+        <img src="gallary/forth-photo.png" alt="Cafe atmosphere">
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+
+    <span class="subtitle">WE WOULD LOVE TO SEE YOU</span>
+
+    <h2>Come Visit <span>SOLACE.</span></h2>
+
+    <p>
+        Your favorite coffee and dessert are waiting for you.
+    </p>
+
+    <a href="mailto:hello@solace.com" class="gold-button">
+        CONTACT US
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <a href="#home" class="footer-logo">SOLACE</a>
+
+    <p>COFFEE & DESSERT</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <small>© 2026 SOLACE. All Rights Reserved.</small>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+  <script src="style.js"></script>
+</body>
+</html>
